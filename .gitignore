@@ -1,0 +1,41 @@
+# --- secrets -----------------------------------------------------------
+.env
+*.env.local
+!.env.example
+
+# --- Python (backend/, memory/) -----------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+*.venv/
+
+# --- sqlite data (generated at runtime, not source) ---------------------
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# --- per-trader libsql knowledge-graph memory files ----------------------
+memory/*.db
+memory/*.db-journal
+
+# --- Node / frontend ------------------------------------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# --- editors / OS ---------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# --- misc runtime logs ------------------------------------------------
+nohup.out
+*.log
